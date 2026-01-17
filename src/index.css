@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ⚠️ AGENT MUST REPLACE: These are placeholder colors. You MUST define a custom palette before writing components. */
+    /* The template uses distinctive placeholder colors to force customization - do NOT use these in production! */
+    
+    /* 
+     * EXAMPLE PALETTES (use as inspiration, replace with your own):
+     * 
+     * Modern SaaS (Business/Enterprise):
+     * --primary: 217 91% 60%;        (Blue #2563EB)
+     * --accent: 217 91% 65%;         (Lighter blue #3B82F6)
+     * 
+     * Bold Tech (Startups/Developer Tools):
+     * --primary: 262 83% 58%;        (Purple #8B5CF6)
+     * --accent: 262 83% 68%;         (Lighter purple #A855F7)
+     * 
+     * Quantum Rose (Creative/Design):
+     * --primary: 330 81% 50%;        (Pink #E6067A)
+     * --accent: 330 81% 70%;         (Lighter pink #F472B6)
+     * 
+     * Ocean Depth (Calm/Professional):
+     * --primary: 200 98% 39%;        (Deep teal #0D9488)
+     * --accent: 200 98% 50%;         (Teal #14B8A6)
+     * 
+     * Sunset Warmth (Friendly/Welcoming):
+     * --primary: 24 95% 53%;         (Orange #F97316)
+     * --accent: 24 95% 63%;          (Lighter orange #FB923C)
+     */
+    
+    /* Mia App Colors - Vibrant Purple Theme */
+    --background: 270 50% 5%;
+    --foreground: 0 0% 100%;
+    --card: 270 50% 8%;
+    --card-foreground: 0 0% 100%;
+    --popover: 270 50% 8%;
+    --popover-foreground: 0 0% 100%;
+    /* Primary: Vibrant Purple */
+    --primary: 266 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 30% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 270 30% 20%;
+    --muted-foreground: 270 10% 70%;
+    /* Accent: Pink/Magenta for highlights */
+    --accent: 330 81% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 270 30% 25%;
+    --input: 270 30% 15%;
+    --ring: 266 70% 55%;
+    --purple-foreground: 0 0% 100%;
+    
+    /* Success color for completed bookings */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Charts */
+    --chart-1: 266 70% 55%;
+    --chart-2: 330 81% 60%;
+    --chart-3: 142 76% 36%;
+    --chart-4: 200 90% 50%;
+    --chart-5: 0 84% 60%;
+
+    /* Sidebar */
+    --sidebar: 270 50% 8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 266 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 30% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 270 30% 25%;
+    --sidebar-ring: 266 70% 55%;
+
+    /* Fonts */
+    --font-sans: DM Sans, sans-serif;
+    --font-serif: Lora, serif;
+    --font-mono: IBM Plex Mono, monospace;
+
+    /* Shadows */
+    --shadow-2xs: 0px 4px 8px -1px hsl(0 0% 0% / 0.05);
+    --shadow-xs: 0px 4px 8px -1px hsl(0 0% 0% / 0.05);
+    --shadow-sm: 0px 4px 8px -1px hsl(0 0% 0% / 0.10), 0px 1px 2px -2px hsl(0 0% 0% / 0.10);
+    --shadow: 0px 4px 8px -1px hsl(0 0% 0% / 0.10), 0px 1px 2px -2px hsl(0 0% 0% / 0.10);
+    --shadow-md: 0px 4px 8px -1px hsl(0 0% 0% / 0.10), 0px 2px 4px -2px hsl(0 0% 0% / 0.10);
+    --shadow-lg: 0px 4px 8px -1px hsl(0 0% 0% / 0.10), 0px 4px 6px -2px hsl(0 0% 0% / 0.10);
+    --shadow-xl: 0px 4px 8px -1px hsl(0 0% 0% / 0.10), 0px 8px 10px -2px hsl(0 0% 0% / 0.10);
+    --shadow-2xl: 0px 4px 8px -1px hsl(0 0% 0% / 0.25);
+
+    /* Misc */
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Mia App Dark Mode */
+    --background: 270 50% 5%;
+    --foreground: 0 0% 100%;
+    --card: 270 50% 8%;
+    --card-foreground: 0 0% 100%;
+    --popover: 270 50% 8%;
+    --popover-foreground: 0 0% 100%;
+    /* Primary: Vibrant Purple */
+    --primary: 266 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 30% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 270 30% 20%;
+    --muted-foreground: 270 10% 70%;
+    /* Accent: Pink/Magenta for highlights */
+    --accent: 330 81% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 270 30% 25%;
+    --input: 270 30% 15%;
+    --ring: 266 70% 55%;
+    
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Charts */
+    --chart-1: 266 70% 55%;
+    --chart-2: 330 81% 60%;
+    --chart-3: 142 76% 36%;
+    --chart-4: 200 90% 50%;
+    --chart-5: 0 84% 60%;
+
+    /* Sidebar */
+    --sidebar: 270 50% 8%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 266 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 30% 15%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 270 30% 25%;
+    --sidebar-ring: 266 70% 55%;
+  }
+
+  /* Purple Utility Classes */
+  .bg-purple-deep {
+    background-color: #1a1025;
+  }
+
+  .text-purple-deep {
+    color: #1a1025;
+  }
+
+  .text-purple-foreground {
+    --tw-text-opacity: 1;
+    color: hsl(var(--purple-foreground) / var(--tw-text-opacity, 1));
+  }
+  
+  .text-purple-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-weight: 700;
+  }
+
+  /* Purple gradient - left to right, deep purple to vibrant purple */
+  .purple-gradient {
+    background: linear-gradient(90deg, #4c1d95 0%, #8b5cf6 50%, #d946ef 100%);
+  }
+
+  .btn-purple-gradient {
+    background: linear-gradient(135deg, #9333ea 0%, #7e22ce 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .btn-purple-gradient:hover {
+    opacity: 0.95;
+    box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3);
+  }
+
+  /* Icon gradient background */
+  .icon-purple-gradient {
+    background: #1e1b4b;
+  }
+
+  /* Icon color for lucide icons */
+  .icon-purple-gradient svg {
+    color: #a78bfa;
+    stroke: #a78bfa;
+  }
+
+  /* Circle numbered step gradient */
+  .step-circle-gradient {
+    background: linear-gradient(135deg, #9333ea 0%, #c026d3 100%);
+  }
+
+  /* Homepage Dark Purple Gradient Background */
+  .bg-hero-gradient {
+    position: relative;
+    overflow: hidden;
+    background-color: hsl(var(--background));
+  }
+
+  .bg-hero-gradient::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.2) saturate(0.5);
+    z-index: 0;
+  }
+
+  .bg-hero-gradient::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.15), transparent 60%),
+                linear-gradient(to bottom, rgba(0, 0, 0, 0.4), transparent, hsl(var(--background)));
+    z-index: 1;
+  }
+  
+  .bg-hero-gradient > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans), 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    letter-spacing: var(--tracking-normal);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
